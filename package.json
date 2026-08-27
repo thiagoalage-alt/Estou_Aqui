@@ -1,0 +1,15 @@
+{
+  "name": "posicionar",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Abre o navegador Chrome com geolocalizacao customizada e persistencia de sessao via Playwright.",
+  "main": "posicionar.js",
+  "scripts": {
+    "start": "node posicionar.js",
+    "verificar": "node posicionar.js --verificar",
+    "example": "node posicionar.js --config config.example.json --verificar"
+  },
+  "dependencies": {
+    "playwright": "^1.47.0"
+  }
+}

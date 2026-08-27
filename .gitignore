@@ -1,0 +1,55 @@
+# =============================================================================
+# Seguranca e Privacidade: URLs e Coordenadas de Geolocalizacao
+# =============================================================================
+# Bloqueia arquivos de configuracao reais contendo dados sensiveis/privados
+config.json
+config.*.json
+*.local.json
+
+# Mantem apenas o template de exemplo rastreado
+!config.example.json
+
+# Variaveis de ambiente
+.env
+.env.*
+!.env.example
+
+# =============================================================================
+# Perfis do Navegador, Sessao e Cookies
+# =============================================================================
+.*-profile/
+.posicionar-*-profile/
+.chrome-profile/
+
+# =============================================================================
+# Dependencias Node.js
+# =============================================================================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# =============================================================================
+# Logs, Relatorios e Dumps Temporarios
+# =============================================================================
+reports/
+logs/
+*.log
+*.tmp
+*.bak
+
+# =============================================================================
+# Sistema Operacional e Editores / IDEs
+# =============================================================================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln

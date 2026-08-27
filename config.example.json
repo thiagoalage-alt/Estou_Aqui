@@ -1,0 +1,15 @@
+{
+  "url": "https://www.google.com/search?q=minha+localiza%C3%A7%C3%A3o",
+  "geolocation": {
+    "latitude": -23.561684,
+    "longitude": -46.655981,
+    "accuracy": 0.1
+  },
+  "browser": {
+    "channel": "chrome",
+    "headless": false,
+    "locale": "pt-BR",
+    "timezoneId": "America/Sao_Paulo",
+    "profileDir": ".posicionar-demo-profile"
+  }
+}
